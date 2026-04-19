@@ -4,15 +4,16 @@ body {
     background: #f0f8ff;
 }
 
-/* HEADER FIJO */
+/* HEADER FIJO SIEMPRE */
 header {
     background: linear-gradient(to right, #0077b6, #00b4d8);
     color: white;
     text-align: center;
-    padding: 20px;
+    padding: 15px 0;
 
-    position: fixed;
+    position: fixed;   /* 👈 CLAVE */
     top: 0;
+    left: 0;
     width: 100%;
     z-index: 1000;
 
@@ -21,19 +22,19 @@ header {
 
 header h1 {
     margin: 0;
-    font-size: 40px;
+    font-size: 35px;
 }
 
 /* NAV */
 nav ul {
     list-style: none;
     padding: 0;
-    margin-top: 15px;
+    margin: 10px 0 0 0;
 }
 
 nav ul li {
     display: inline;
-    margin: 0 10px;
+    margin: 0 12px;
 }
 
 nav a {
@@ -47,9 +48,9 @@ nav a:hover {
     color: #ffd166;
 }
 
-/* ESPACIO PARA QUE NO TAPE EL CONTENIDO */
+/* 👇 ESTO EVITA QUE EL HEADER TAPE EL CONTENIDO */
 main {
-    margin-top: 140px;
+    margin-top: 120px;
 }
 
 /* HERO */
